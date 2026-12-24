@@ -3,4 +3,4 @@ jobs:
   ci:
     runs-on: ubuntu-latest
     steps:
-      - run: echo ok
+      - run: sleep 60 && echo ok
